@@ -1,0 +1,5 @@
+# stray Windows cache dump picked up from a bad path expansion
+%SystemDrive%/
+node_modules/
+*.log
+Thumbs.db

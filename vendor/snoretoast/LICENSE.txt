@@ -1,0 +1,7 @@
+snoretoast-x64.exe is vendored from node-notifier (MIT, Copyright (c) 2017 Mikael Brevik)
+https://github.com/mikaelbr/node-notifier
+
+Vendored because win-native-toast's C# bridge fails COM activator registration on
+Windows 11 build 26100 ("Failed to register notification activator"), which makes
+every toast silently vanish. snoretoast registers itself under its own AUMID
+("SnoreToast") instead of a path-derived AUMID and delivers reliably.

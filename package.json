@@ -1,0 +1,39 @@
+{
+  "name": "dsh-wintoast",
+  "version": "0.1.0",
+  "description": "DSH plugin: Windows native toast notifications when a task completes or user action is needed (approval / blocked). 任务完成与需要用户操作时弹出 Win 原生通知。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "toast",
+    "notification",
+    "windows"
+  ],
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "vendor"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/under-the-ocean/dsh-plugin-wintoast.git"
+  },
+  "bugs": {
+    "url": "https://github.com/under-the-ocean/dsh-plugin-wintoast/issues"
+  },
+  "homepage": "https://github.com/under-the-ocean/dsh-plugin-wintoast#readme"
+}

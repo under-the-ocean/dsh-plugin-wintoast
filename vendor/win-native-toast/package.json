@@ -1,0 +1,25 @@
+{
+  "name": "win-native-toast",
+  "version": "1.0.5",
+  "description": "Production-grade Windows toast notifications for Node.js with progress support (vendored copy)",
+  "type": "module",
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/types/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/types/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/types/index.d.ts",
+        "default": "./dist/cjs/index.js"
+      }
+    }
+  },
+  "license": "MIT",
+  "os": [
+    "win32"
+  ]
+}
